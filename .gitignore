@@ -13,3 +13,8 @@ next-env.d.ts
 # Google service-account keys must never be committed
 *service-account*.json
 charged-ground-*.json
+
+# Cloudflare build output
+.open-next
+.wrangler
+.dev.vars
