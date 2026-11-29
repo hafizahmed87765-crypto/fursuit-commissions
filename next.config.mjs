@@ -35,6 +35,9 @@ const nextConfig = {
   // bounce back here forever. Links, canonicals and sitemaps keep the slash.
   skipTrailingSlashRedirect: true,
   poweredByHeader: false,
+  // The Cloudflare build (OpenNext sets NEXT_PRIVATE_STANDALONE) can't run the native sharp
+  // module, so admin uploads resize through Cloudflare Images instead. Vercel keeps sharp.
+  ...(process.env.NEXT_PRIVATE_STANDALONE === "true" ? { turbopack: { resolveAlias: { sharp: "./src/lib/sharp-cloudflare.ts" } } } : {}),
   // Room for several photos per gallery upload (each is capped at 10 MB server-side).
   experimental: { serverActions: { bodySizeLimit: "60mb" } },
   images: {

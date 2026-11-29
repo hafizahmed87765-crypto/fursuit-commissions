@@ -1,0 +1,14 @@
+// Cloudflare Workers config for the OpenNext adapter (npm run deploy:cf).
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "fursuit-commissions",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
+  "services": [{ "binding": "WORKER_SELF_REFERENCE", "service": "fursuit-commissions" }],
+  "images": { "binding": "IMAGES" },
+  // Keep dashboard variables on deploy.
+  "keep_vars": true,
+  "observability": { "enabled": true }
+}
