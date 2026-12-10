@@ -1,6 +1,10 @@
 // FAQ answers are written from the studio's Terms of Service and existing
 // homepage FAQ. Keep them in sync with /terms-and-conditions/.
 
+import { planFrom } from "./pricing";
+
+const usd = (n: number) => `$${n.toLocaleString("en-US")}`;
+
 export type Faq = { q: string; a: string; link?: { href: string; label: string } };
 
 export const generalFaqs: Faq[] = [
@@ -132,6 +136,14 @@ export const pricingFaqs: Faq[] = [
     q: "How much does a custom fursuit cost?",
     a: "It depends on coverage and design. Fursuit heads start from $700, mini partials from $1,000, partials from $1,200 and fullsuits from $1,600, and parts have their own starting prices. Markings, style and extras are added in your quote. Quotes are free and don't commit you to anything.",
     link: { href: "/get-a-quote/", label: "Get a free fursuit quote" },
+  },
+  {
+    q: "How much does a fursuit cost on average?",
+    a: `There is no single average, because coverage changes the price more than anything else. Across established makers, a custom head is usually several hundred to a few thousand US dollars, and a full custom fursuit usually costs a few thousand. With us, heads start from ${usd(planFrom.head)}, partials from ${usd(planFrom.partial)} and fullsuits from ${usd(planFrom.fullsuit)}, confirmed in a written quote.`,
+  },
+  {
+    q: "Why are fursuits so expensive?",
+    a: "Every custom fursuit is handmade for one character. A head base is carved and fitted, the fur is patterned piece by piece for every marking, then sewn, shaved and finished, and a fullsuit adds a bodysuit made to your measurements. That is dozens to hundreds of hours of skilled work, plus faux fur, foam and materials.",
   },
   {
     q: "Why don't you list a fixed price for fullsuits?",

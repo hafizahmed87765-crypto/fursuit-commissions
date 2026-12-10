@@ -11,6 +11,8 @@ export type GuideSection = {
   steps?: { title: string; body: string }[];
   /** One sentence after the paragraphs: `{lead} {link}.` */
   link?: GuideLink & { lead: string };
+  /** Build photos shown under the section. */
+  images?: { src: string; width: number; height: number; alt: string; contain?: boolean }[];
 };
 export type Guide = {
   slug: string;
@@ -143,6 +145,18 @@ export const guides: Guide[] = [
         paragraphs: ["Use a wide-tooth comb or a slicker brush made for pets or wigs. Brush gently from the tips toward the base, holding the fur close to the backing so you don't pull fibres out."],
       },
       {
+        heading: "Cleaning by fur colour",
+        paragraphs: ["The colour of your fur changes what to watch for. Light colours show dirt, dark and bright colours can bleed, and high-contrast suits need both kinds of care."],
+        steps: [
+          { title: "White and cream fursuits", body: "White fur shows sweat, makeup and floor dirt first. Spot clean after every wear, keep paws and tail tips clean, and store the suit out of sunlight, which yellows white fibres over time." },
+          { title: "Pink and white or pastel fursuits", body: "Pastels fade and pick up stains easily. Wash in cool water with a colour-safe detergent, and wash pink and white pieces separately if the pink is new or very bright." },
+          { title: "Black fursuits", body: "Black fur shows lint, dust and detergent residue rather than dirt. Use a lint roller lightly, rinse well so no soap is left in the fur, and keep it out of the sun to stop fading." },
+          { title: "Red and black or bright fursuits", body: "Saturated reds, blues and purples are the most likely to bleed. Use cold water only, never soak the suit, and dry it flat or hanging straight away so colour can't run into lighter areas." },
+          { title: "Blue and other bold colours", body: "Bright colours fade in sunlight and with hot water. Wash cool, dry in the shade and brush gently to keep the fur soft." },
+          { title: "Spot test first", body: "Before using any cleaner on a new colour, test it on a hidden seam or spare fur and check that nothing transfers to a white cloth." },
+        ],
+      },
+      {
         heading: "Storing your suit",
         list: [
           "Store the head on a stand or stuffed with soft fabric so it keeps its shape.",
@@ -157,6 +171,8 @@ export const guides: Guide[] = [
     ],
     faqs: [
       { q: "Can I put my fursuit in the washing machine?", a: "Only fabric parts without foam or resin, and only if your care notes allow it, on a cold, gentle cycle inside a laundry bag. Hand washing is safest. Never machine wash a head." },
+      { q: "How do I keep a white fursuit clean?", a: "Spot clean white fur after every wear, brush it gently, wash fabric parts in cool water and store the suit out of sunlight so it doesn't yellow." },
+      { q: "Will my fursuit colours bleed in the wash?", a: "Bright and dark colours like red, blue and black can bleed. Use cold water, never soak the suit, and dry it straight away. Test any cleaner on a hidden spot first." },
       { q: "How do I stop my fursuit head smelling?", a: "Air it out after every wear, use a fabric-safe disinfectant spray inside, and let it dry completely before storing." },
       { q: "Can you repair my fursuit?", a: "Yes. Send photos through our repair form and we will tell you what can realistically be done before you ship anything." },
     ],
@@ -263,6 +279,94 @@ export const guides: Guide[] = [
       { label: "Start your commission", href: "/get-a-quote/" },
       { label: "Ref sheets at MyFurryRefSheet.com", href: "https://myfurryrefsheet.com/" },
       { label: "18+ art at NSFWFurryArt.com", href: "https://www.nsfwfurryart.com/", rel: "nofollow" },
+    ],
+  },
+  {
+    slug: "purple-cat-kemono-fullsuit-ref-sheet-to-fursuit",
+    kind: "Blog",
+    title: "From ref sheet to fullsuit: building a purple Kemono cat",
+    metaTitle: "From Ref Sheet to Fursuit: A Purple Kemono Cat Fullsuit Build",
+    description: "Follow a real custom cat fursuit commission from reference sheet to finished Kemono fullsuit: head base patterning, striped bodysuit panels, the tail and the finished purple cat.",
+    published: "2026-12-11",
+    readMinutes: 4,
+    image: { src: "/media/work/kemono-purple-cat-fullsuit-1.webp", width: 600, height: 1028, alt: "Finished purple Kemono cat fullsuit with a black fringe over one eye, black stripes and a lilac belly, arms crossed" },
+    intro:
+      "This purple cat fullsuit started as a two-view reference sheet and ended as a Kemono-style suit with a shaggy black fringe, one big blue eye and stripes that line up from arm to leg. Here is how the ref sheet became the fursuit, step by step.",
+    sections: [
+      {
+        heading: "1. The reference sheet",
+        paragraphs: [
+          "The client sent a front and back ref sheet: a purple cat with a black fringe falling over one eye, a single visible blue eye, black stripes on the arms, thighs and tail, black hand and feet paws, and a lighter tail tip. Clear front and back views mean every stripe can be placed before any fur is cut.",
+        ],
+        link: { lead: "No ref sheet yet? You can get one drawn at", label: "MyFurryRefSheet.com", href: "https://myfurryrefsheet.com/" },
+        images: [
+          { src: "/media/work/purple-cat-journey-ref-sheet.webp", width: 1052, height: 1600, alt: "Purple cat fursuit reference sheet with front and back views: black fringe, blue eye, black arm and leg stripes, black paws and a striped tail", contain: true },
+        ],
+      },
+      {
+        heading: "2. Head base and patterning",
+        paragraphs: [
+          "We shaped the head base, wrapped it in film and drew the seams, the eye openings and the brow mark straight from the art. Pointed cat ears were cut and set on before patterning, so the fur pattern follows the final shape of the head.",
+        ],
+        images: [
+          { src: "/media/work/purple-cat-journey-head-base-side.webp", width: 760, height: 1014, alt: "Cat fursuit head base wrapped in film with seam lines, eye openings and pointed ears, side view" },
+          { src: "/media/work/purple-cat-journey-head-base-front.webp", width: 760, height: 1014, alt: "Cat fursuit head base wrapped in film with the centre seam and eye shapes drawn on, front view" },
+        ],
+      },
+      {
+        heading: "3. Furring the head",
+        paragraphs: [
+          "Purple fur went on first, then the long black hair was layered and trimmed into the fringe with purple streaks, as on the ref sheet. The nose was placed by hand, and the Kemono eye went in last, with a soft brow mark above it.",
+        ],
+        images: [
+          { src: "/media/work/purple-cat-journey-head-furred.webp", width: 760, height: 1014, alt: "Furred purple cat fursuit head with a black fringe before the eyes are fitted, nose being placed by hand" },
+          { src: "/media/work/purple-cat-journey-head-eyes.webp", width: 460, height: 1010, alt: "Purple Kemono cat fursuit head with a black fringe and a large blue anime eye fitted" },
+        ],
+      },
+      {
+        heading: "4. Bodysuit panels and stripes",
+        paragraphs: [
+          "The bodysuit was cut from a pattern made to the client's measurements. Each black stripe is its own fur panel, numbered and sewn in, so the curves match the art and meet cleanly across the seams of the arms and legs.",
+        ],
+        images: [
+          { src: "/media/work/purple-cat-journey-fur-pieces.webp", width: 760, height: 1014, alt: "Cut purple and black faux fur pieces for a cat fursuit bodysuit" },
+          { src: "/media/work/purple-cat-journey-arm-pattern.webp", width: 760, height: 1014, alt: "Purple fursuit bodysuit panel with two curved black stripe pieces sewn in and numbered" },
+          { src: "/media/work/purple-cat-journey-back-pattern.webp", width: 760, height: 1014, alt: "Back panels of a purple cat fursuit bodysuit laid out with black stripe pieces" },
+        ],
+      },
+      {
+        heading: "5. The tail",
+        paragraphs: [
+          "The tail was patterned in sections: purple, lilac bands, one black stripe and a pale tip, then sewn, stuffed and brushed out so the stripes read from across a room.",
+        ],
+        images: [
+          { src: "/media/work/purple-cat-journey-tail-pattern.webp", width: 760, height: 1014, alt: "Cat fursuit tail pattern sewn from purple, lilac and black fur sections, backing side up" },
+          { src: "/media/work/purple-cat-journey-tail-furred.webp", width: 760, height: 1014, alt: "Finished purple cat fursuit tail with lilac bands, a black stripe and a pale tip" },
+        ],
+      },
+      {
+        heading: "6. Finished and worn",
+        paragraphs: [
+          "The finished head, bodysuit, hand paws, feet paws and tail were checked together against the ref sheet before shipping, with a paw-print bandana to finish the look.",
+        ],
+        images: [
+          { src: "/media/work/kemono-purple-cat-fullsuit-4.webp", width: 960, height: 1224, alt: "Finished purple cat bodysuit on a mannequin with hand paws, feet paws and tail, the head on a stand" },
+          { src: "/media/work/kemono-purple-cat-fullsuit-2.webp", width: 600, height: 1030, alt: "Purple Kemono cat fullsuit worn, three-quarter view with arms crossed" },
+          { src: "/media/work/kemono-purple-cat-fullsuit-3.webp", width: 600, height: 1004, alt: "Purple Kemono cat fullsuit worn, posing with the striped tail out" },
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Can you make a cat fursuit from my ref sheet?", a: "Yes. Send a ref sheet with front and back views, and we pattern the head, markings, paws and tail from it. Your written quote confirms the price before you pay." },
+      { q: "How long does a custom fullsuit take?", a: "Production takes about 6 to 12 weeks on average, depending on complexity. Your quote includes an estimated timeline." },
+      { q: "Will I see progress photos?", a: "Yes. You receive WIP photos at every major stage and can ask for changes before we move on." },
+    ],
+    related: [
+      { label: "Cat fursuits", href: "/cat-fursuits/" },
+      { label: "Kemono fursuits", href: "/kemono-fursuits/" },
+      { label: "Full fursuits", href: "/full-fursuits/" },
+      { label: "Start your commission", href: "/get-a-quote/" },
+      { label: "Ref sheets at MyFurryRefSheet.com", href: "https://myfurryrefsheet.com/" },
     ],
   },
 ];

@@ -69,7 +69,7 @@ export default function ProcessPage() {
 
       <section aria-labelledby="journey" className="bg-lavender-soft py-16 sm:py-20">
         <div className="container-x">
-          <SectionHeading id="journey" eyebrow="A real commission" title="From ref sheet to finished fursuit" mark="finished fursuit" lede="One toony tiger fullsuit, from the client's reference sheet through head patterning and the duct-tape dummy to delivery." />
+          <SectionHeading id="journey" eyebrow="A real commission" title="From ref sheet to finished fursuit" mark="finished fursuit" lede="Two real fullsuits, a toony tiger and a purple Kemono cat, from the client's reference sheet through head and bodysuit patterning to the finished suit." />
           <BuildJourney />
         </div>
       </section>

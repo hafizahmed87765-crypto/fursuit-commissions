@@ -8,6 +8,10 @@ const intro =
 
 const faqs: Faq[] = [
   {
+    q: "What is a Toony fursuit?",
+    a: "A Toony fursuit is a fursuit styled like a Western cartoon character: big expressive eyes, exaggerated shapes, bold colour blocks and a wide smile. It's one of the most popular fursuit styles, and it can be a Toony head, a partial or a full suit for any species.",
+  },
+  {
     q: "What's the difference between Toony and Kemono?",
     a: "Both are cartoon-inspired. Toony suits favour bold, exaggerated shapes like big brows, wide grins and chunky features, while Kemono suits follow anime proportions with a softer, doll-like face.",
   },
