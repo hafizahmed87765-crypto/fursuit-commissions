@@ -25,8 +25,12 @@ const faqs: Faq[] = [
     a: "The fursuit head base is the structure under the fur. We hand-carve a foam fursuit head base or build on a resin base, shaped to your character and sized to your head, so the fursuit head fits and holds its shape.",
   },
   {
+    q: "Is a foam or 3D-printed fursuit head base better?",
+    a: "Both work. Carved foam is light, soft and easy to shape around unusual faces; 3D-printed and resin bases are rigid and keep crisp, repeatable shapes. We hand-carve foam head bases or build on resin, chosen to suit your character, and size either one to your head.",
+  },
+  {
     q: "Can you make a Kemono fursuit head?",
-    a: "Yes. A Kemono fursuit head has large anime eyes, a small muzzle and a soft, rounded face. We also make Toony fursuit heads with bolder, more expressive features.",
+    a: "Yes. A Kemono fursuit head is an anime-style head: large glossy eyes, a small muzzle and a soft, rounded face, often with hair. We also make Toony fursuit heads with bolder, more expressive features.",
     link: { href: "/kemono-fursuits/", label: "See Kemono fursuits" },
   },
   {

@@ -1,10 +1,19 @@
 import ServiceLanding from "@/components/ServiceLanding";
-import { generalFaqs } from "@/content/faqs";
+import { generalFaqs, type Faq } from "@/content/faqs";
 import { pageMeta } from "@/lib/seo";
 
 const path = "/fursuit-commission/";
 const intro =
   "Heads, partials and fullsuits made from scratch around your reference sheet, in any species and style: a custom furry costume of your own character. You get a personal quote, WIP photos at every stage and worldwide shipping.";
+
+const faqs: Faq[] = [
+  ...generalFaqs.slice(0, 8),
+  {
+    q: "How do I find a fursuit maker I can trust?",
+    a: "Look for a portfolio of finished suits (not only renders), WIP photos from real builds, a written quote before you pay, clear payment and refund terms, and reviews from past clients. We send WIP photos at every stage and confirm your price in writing before any payment.",
+    link: { href: "/gallery/", label: "See finished fursuits" },
+  },
+];
 
 export const metadata = pageMeta({
   title: "Custom Fursuit Commissions: Fullsuits, Partials & Heads",
@@ -31,7 +40,7 @@ export default function Page() {
         { title: "Any style", body: "Kemono, Toony or somewhere in between. Tell us the look you want." },
         { title: "Made to fit", body: "Bodysuits and paws are sized to your measurements." },
       ]}
-      faqs={generalFaqs.slice(0, 8)}
+      faqs={faqs}
       related={[
         { href: "/fursuit-prices/", label: "Fursuit prices", body: "What affects the cost of a custom fursuit" },
         { href: "/kemono-fursuits/", label: "Kemono suits", body: "Anime-inspired faces with big glossy eyes" },

@@ -154,7 +154,7 @@ export default async function HomePage() {
 
       <section aria-labelledby="journey" className="bg-lavender-soft py-16 sm:py-24">
         <div className="container-x">
-          <SectionHeading id="journey" eyebrow="Ref sheet to fursuit" title="Watch a character come to life" mark="come to life" lede="A real toony tiger fullsuit: the client's ref sheet, the head and bodysuit patterns, and the finished suit at home." />
+          <SectionHeading id="journey" eyebrow="Ref sheet to fursuit" title="Watch a character come to life" mark="come to life" lede="Two real fullsuits, a toony tiger and a purple Kemono cat: the client's ref sheet, the head and bodysuit patterns, and the finished suit. Pick a build to see each step." />
           <BuildJourney />
         </div>
       </section>

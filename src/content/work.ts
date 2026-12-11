@@ -45,6 +45,56 @@ export const work: WorkProduct[] = [
     ]
   },
   {
+    "slug": "kemono-purple-cat-fullsuit",
+    "title": "Purple cat Kemono fullsuit",
+    "style": "kemono",
+    "tags": [
+      "kemono",
+      "fullsuit",
+      "paws",
+      "tail"
+    ],
+    "description": "Kemono-style purple cat fullsuit with a black shaggy fringe over one eye, a blue anime eye, black arm and leg stripes, a lilac belly, black hand and feet paws and a striped tail",
+    "photos": [
+      {
+        "src": "/media/work/kemono-purple-cat-fullsuit-1.webp",
+        "width": 600,
+        "height": 1028,
+        "alt": "Kemono-style purple cat fullsuit with a black shaggy fringe over one eye, a blue anime eye, black arm and leg stripes, a lilac belly, black hand and feet paws and a striped tail, full-body front view with arms crossed"
+      },
+      {
+        "src": "/media/work/kemono-purple-cat-fullsuit-2.webp",
+        "width": 600,
+        "height": 1030,
+        "alt": "Kemono-style purple cat fullsuit with a black shaggy fringe over one eye, a blue anime eye, black arm and leg stripes, a lilac belly, black hand and feet paws and a striped tail, three-quarter view with arms crossed"
+      },
+      {
+        "src": "/media/work/kemono-purple-cat-fullsuit-3.webp",
+        "width": 600,
+        "height": 1004,
+        "alt": "Kemono-style purple cat fullsuit with a black shaggy fringe over one eye, a blue anime eye, black arm and leg stripes, a lilac belly, black hand and feet paws and a striped tail, posing with the striped tail out"
+      },
+      {
+        "src": "/media/work/kemono-purple-cat-fullsuit-4.webp",
+        "width": 960,
+        "height": 1224,
+        "alt": "Kemono-style purple cat fullsuit with a black shaggy fringe over one eye, a blue anime eye, black arm and leg stripes, a lilac belly, black hand and feet paws and a striped tail, bodysuit, hand paws, feet paws and tail with the head on a stand"
+      },
+      {
+        "src": "/media/work/kemono-purple-cat-fullsuit-5.webp",
+        "width": 600,
+        "height": 1134,
+        "alt": "Kemono-style purple cat fullsuit with a black shaggy fringe over one eye, a blue anime eye, black arm and leg stripes, a lilac belly, black hand and feet paws and a striped tail, head with a paw-print bandana, three-quarter view"
+      },
+      {
+        "src": "/media/work/kemono-purple-cat-fullsuit-6.webp",
+        "width": 600,
+        "height": 960,
+        "alt": "Kemono-style purple cat fullsuit with a black shaggy fringe over one eye, a blue anime eye, black arm and leg stripes, a lilac belly, black hand and feet paws and a striped tail, head with a paw-print bandana, front view"
+      }
+    ]
+  },
+  {
     "slug": "kemono-red-panda-fursuit-head",
     "title": "Red panda Kemono head",
     "style": "kemono",

@@ -12,6 +12,15 @@ const faqs: Faq[] = [
     a: "Kemono (Japanese for “beast”) suits use anime-style proportions: oversized, often glossy eyes, a short muzzle, rounded cheeks and a cute, doll-like expression. Many have long hair or wigs.",
   },
   {
+    q: "Is a Japanese-style fursuit the same as a Kemono fursuit?",
+    a: "Mostly, yes. “Japanese-style” and “Asian” fursuits usually mean Kemono: the anime-inspired look made popular by makers in Japan, China and Korea. Kig suits are a close cousin with a doll-like full face. We make Kemono heads, partials and full suits for any species.",
+  },
+  {
+    q: "What's the difference between Kemono and Toony fursuits?",
+    a: "Kemono fursuits are soft and cute, with big glossy anime eyes and a short muzzle. Toony fursuits are Western-cartoon style, with bold shapes, exaggerated expressions and bright colours. Both are fully custom; the choice comes down to how your character is drawn.",
+    link: { href: "/guides/kemono-vs-toony-fursuits/", label: "Kemono vs Toony guide" },
+  },
+  {
     q: "Can my Kemono suit have hair?",
     a: "Yes. Long hair, braids and fringes are common on Kemono characters, and several of our pieces include them. Show us the hairstyle on your reference and we'll include it in your quote.",
   },

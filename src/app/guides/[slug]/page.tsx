@@ -105,6 +105,13 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
                     ))}
                   </ol>
                 ) : null}
+                {s.images ? (
+                  <div className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-3">
+                    {s.images.map((im) => (
+                      <Image key={im.src} src={im.src} alt={im.alt} width={im.width} height={im.height} sizes="(min-width: 1024px) 15rem, 45vw" className={`toon aspect-[3/4] w-full bg-white ${im.contain ? "object-contain p-2" : "object-cover"}`} />
+                    ))}
+                  </div>
+                ) : null}
               </section>
             ))}
           </div>
