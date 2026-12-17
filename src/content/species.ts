@@ -2,6 +2,9 @@
 // Each entry carries its own intro, traits and FAQs; shared FAQs (price, for sale, realistic)
 // are added by the page. `photos` matches work slugs; `hero` is a work slug for the hero photo.
 import type { Faq } from "./faqs";
+import { planFrom } from "./pricing";
+
+const usd = (n: number) => `$${n.toLocaleString("en-US")}`;
 
 export type Species = {
   slug: string;
@@ -460,22 +463,26 @@ export const species: Species[] = [
     slug: "deer-fursuits",
     name: "deer",
     crumb: "Deer Fursuits",
-    h1: "Custom Deer Fursuits & Reindeer Fursuits",
-    title: "Custom Deer Fursuits & Reindeer Fursuits",
-    description: "Custom deer fursuit and reindeer fursuit commissions: deer fursuit heads with soft antlers, partials and full deer fursuits made to your ref sheet.",
-    intro: "Big ears, soft antlers and a gentle face: a deer fursuit is a classic. Every custom deer fursuit and reindeer fursuit is built from your ref sheet, as a deer fursuit head, a partial or a full deer fursuit.",
-    keywords: "deer fursuit 1000/27, fursuit deer 320/23, reindeer fursuit 170/25, deer fursuit head 140/24, deer fursuits 110/24, realistic deer fursuit 90/21, deer fursuit head base 50/20",
+    h1: "Custom Deer Fursuits for Sale",
+    title: "Deer Fursuits for Sale: Custom Heads & Fullsuits",
+    // Google's top results for "deer fursuit" are shopping grids (Etsy, eBay, Amazon), so price and "for sale" lead.
+    description: `Custom deer fursuits for sale: deer fursuit heads from ${usd(planFrom.head)}, partials from ${usd(planFrom.partial)} and full deer fursuits from ${usd(planFrom.fullsuit)}, with soft antlers, fawn spots or reindeer ruffs.`,
+    intro: `Looking for a deer fursuit for sale? Every deer fursuit here is made to order from your ref sheet: a deer fursuit head from ${usd(planFrom.head)}, a partial from ${usd(planFrom.partial)} or a full deer fursuit from ${usd(planFrom.fullsuit)}, with big ears, soft antlers and fawn spots, in Kemono or Toony style.`,
+    keywords: "deer fursuit 1000/27, fursuit deer 320/23, reindeer fursuit 170/25, deer fursuit head 140/24, deer fursuits 110/24, realistic deer fursuit 90/21, deer fursuit head base 50/20. SERP (Dec 2026): Etsy, eBay, Pinterest, Reddit makers thread, Meow Fursuits shop, Amazon",
     traits: [
-      { title: "Deer fursuit head base", body: "A long deer face and large ears on a deer fursuit head base." },
-      { title: "Soft antlers", body: "Light, soft antlers that are safe to wear and bump." },
-      { title: "Fawn spots", body: "Fawn spots and markings placed on the pattern." },
-      { title: "Reindeer builds", body: "Thick reindeer ruffs and big antlers for winter characters." },
+      { title: "Fawn & whitetail", body: "A soft deer face, big ears and fawn spots or a white tail tip, placed from your ref sheet." },
+      { title: "Stag with antlers", body: "Light, soft antlers shaped to your art, from small points to a full rack, safe to wear and bump." },
+      { title: "Reindeer", body: "A thick neck ruff, bigger antlers and winter colours for reindeer and Christmas characters." },
+      { title: "Kemono or Toony deer", body: "Big anime eyes and a rounded face, or bold cartoon shapes and expressions." },
     ],
     faqs: [
+      { q: "Where can I buy a deer fursuit?", a: `Marketplaces like Etsy and eBay list premade and secondhand deer fursuits, which are someone else's design. For your own deer character, commission a custom maker: we build every deer fursuit to order from your ref sheet, with heads from ${usd(planFrom.head)} and a written quote before you pay.`, link: { href: "/get-a-quote/", label: "Request a deer fursuit quote" } },
+      { q: "How do I choose a good deer fursuit maker?", a: "Look for finished photos of real suits, not only renders, and ask how the antlers are made and attached. A good maker shows WIP photos as they build, confirms the price in writing and has reviews from past clients. We send WIP photos at every stage.", link: { href: "/gallery/", label: "See finished fursuits" } },
       { q: "Are deer fursuit antlers heavy?", a: "No. Antlers on a deer fursuit are made light and soft so the deer fursuit head stays balanced and safe to wear." },
       { q: "Can you make a reindeer fursuit?", a: "Yes. A reindeer fursuit adds a thick neck ruff and larger antlers to a deer fursuit, built from your ref sheet." },
+      { q: "Can a deer fursuit have hooves?", a: "Yes. Hoof-style hand and feet paws can be made for a full deer fursuit, or classic paws if your character has them." },
     ],
-    related: ["goat-fursuits", "bunny-fursuits", "cow-fursuits"],
+    related: ["goat-fursuits", "horse-fursuits", "sheep-fursuits"],
   },
   {
     slug: "goat-fursuits",
